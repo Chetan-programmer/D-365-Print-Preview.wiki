@@ -1,6 +1,6 @@
 Welcome to the D-365-Print-Preview wiki!
 
-1. Customized the Opportunity Payout for the purpose of Prit. 
+1. Customized the Opportunity Payout for the purpose of Print. 
 2. Get the formId, In the URL of the form where you get the FormID (GUID).
 3. Get the Current Opportunity record Guid.
 4. Create New webResource type should be javascript & Pest the Javascript method "PrintPreview()"  mention below.
